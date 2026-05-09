@@ -1,6 +1,13 @@
+from django.shortcuts import render
 from rest_framework import viewsets
 from .models import Sucursal, Clinica
 from .serializers import SucursalSerializer, ClinicaSerializer
+
+def index_view(request):
+    """
+    Vista para renderizar la interfaz gráfica del frontend.
+    """
+    return render(request, 'farmacia/index.html')
 
 class SucursalViewSet(viewsets.ModelViewSet):
     """

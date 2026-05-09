@@ -16,9 +16,12 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path, include
+from farmacia.views import index_view
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    # Ruta raíz para la interfaz gráfica
+    path('', index_view, name='index'),
     # Conectamos las rutas de nuestra API bajo la dirección "api/"
     path('api/', include('farmacia.urls')),
 ]
