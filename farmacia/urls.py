@@ -1,0 +1,14 @@
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+from .views import SucursalViewSet, ClinicaViewSet
+
+# Creamos el enrutador
+router = DefaultRouter()
+# Registramos nuestras vistas
+router.register(r'sucursales', SucursalViewSet)
+router.register(r'clinicas', ClinicaViewSet)
+
+# Exponemos las rutas
+urlpatterns = [
+    path('', include(router.urls)),
+]
