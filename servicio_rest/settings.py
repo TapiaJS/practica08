@@ -48,7 +48,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # --- Agregados para la Practica 08 ---
     'rest_framework',
-    'farmacia',
+    'farmacia.apps.FarmaciaConfig',
 ]
 
 MIDDLEWARE = [
@@ -66,7 +66,7 @@ ROOT_URLCONF = 'servicio_rest.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [BASE_DIR / 'templates'],
+        'DIRS': [BASE_DIR / 'farmacia' / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
