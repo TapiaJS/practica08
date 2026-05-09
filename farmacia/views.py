@@ -27,6 +27,13 @@ class SucursalViewSet(viewsets.ModelViewSet):
 class ClinicaViewSet(viewsets.ModelViewSet):
     """
     Vista (View) que maneja las operaciones CRUD para el modelo Clinica.
+    
+    Esta clase implementa automáticamente:
+    - GET /clinicas/ : Obtiene todas las clínicas registradas.
+    - GET /clinicas/{id}/ : Obtiene los detalles de una clínica específica.
+    - POST /clinicas/ : Registra una nueva clínica.
+    - PUT/PATCH /clinicas/{id}/ : Modifica la información de una clínica.
+    - DELETE /clinicas/{id}/ : Elimina una clínica del sistema.
     """
     queryset = Clinica.objects.all()
     serializer_class = ClinicaSerializer

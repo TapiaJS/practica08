@@ -15,6 +15,8 @@ class SucursalSerializer(serializers.ModelSerializer):
 class ClinicaSerializer(serializers.ModelSerializer):
     """
     Serializador para el modelo Clinica.
+    Transforma los datos de los modelos a tipos de datos nativos de Python que
+    luego pueden ser fácilmente renderizados a JSON.
     """
     class Meta:
         model = Clinica
